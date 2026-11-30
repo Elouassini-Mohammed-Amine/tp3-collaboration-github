@@ -1,3 +1,4 @@
+// Recherche d'un apprenant par son nom
 console.log('Init');
 console.log('Module apprenants');
 function ajouterapprenant() {
